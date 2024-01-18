@@ -9,20 +9,13 @@ This page holds instructions for internal use.
 
 1. fork the repository via GitHub
 
-1. clone the forked repository to a local directory
+1. clone the forked repository to a local directory `git clone git@github.com:<username>/gbtdocs.git gbtdocs-fork`
 
-`git clone git@github.com:<username>/gbtdocs.git gbtdocs-fork`
+1. setup your python environment. Pedro used: `/home/scratch/psalas/.conda/py3.12/bin/python -m venv py3.12-venv`
 
-1. setup your python environment
+1. Activate your virtual python environment `source py3.12-venv/bin/activate
 
-Pedro used: 
-`/home/scratch/psalas/.conda/py3.12/bin/python -m venv py3.12-venv`
-
-1. Activate your virtual python environment
-`source py3.12-venv/bin/activate
-
-
-1. Install dependencies
+1. Install dependencies 
 `cd gbtdocs-fork/docs`
 `python -m pip install -r requirements.txt`
 
