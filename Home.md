@@ -33,7 +33,7 @@ This page holds instructions for internal use.
  TODO: Add code
 
 1. Launch autobuild
-`sphinx-autobuild source build -b html --host ``hostname``--port 9050`
+`sphinx-autobuild source build -b html --host `hostname`--port 9050`
 
 1. start editing and check the results
 1. save your progress
