@@ -106,8 +106,8 @@ alias gbtdocsEdit="cd $DOCS_ROOT/source"
 
 
 1. Open a terminal
-   1.`gbtdocsRun`
-       This will launch the autobuild, open the link in a browser on your local machine (you don't need to do that on your host machine, e.g. planck)
+   1. `gbtdocsRun`
+      This will launch the autobuild, open the link in a browser on your local machine (you don't need to do that on your host machine, e.g. planck)
 
    
 1. Open a second terminal
