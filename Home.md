@@ -52,34 +52,34 @@ This page holds instructions for internal use.
    * Anaconda (`conda`) is available on GBO computers, but it is not "initialized" in the shell. That means by default you will not be able to "activate" any conda environments. To fix this, add the following to your `~/.bash_profile`:
 
       ```
-# Initializes conda support in your shell
-initconda () 
-{ 
-    _CONDA_PATH=/opt/local/stow/anaconda3;
-    __conda_setup="$('$_CONDA_PATH/bin/conda' 'shell.bash' 'hook' 2> /dev/null)";
-    if [ $? -eq 0 ]; then
-        eval "$__conda_setup";
-    else
-        if [ -f "$_CONDA_PATH/etc/profile.d/conda.sh" ]; then
-            . "$_CONDA_PATH/etc/profile.d/conda.sh";
-        else
-            export PATH="$_CONDA_PATH/bin:$PATH";
-        fi;
-    fi;
-    unset __conda_setup
-}
+      # Initializes conda support in your shell
+      initconda () 
+      { 
+          _CONDA_PATH=/opt/local/stow/anaconda3;
+          __conda_setup="$('$_CONDA_PATH/bin/conda' 'shell.bash' 'hook' 2> /dev/null)";
+          if [ $? -eq 0 ]; then
+              eval "$__conda_setup";
+          else
+              if [ -f "$_CONDA_PATH/etc/profile.d/conda.sh" ]; then
+                  . "$_CONDA_PATH/etc/profile.d/conda.sh";
+              else
+                  export PATH="$_CONDA_PATH/bin:$PATH";
+              fi;
+          fi;
+          unset __conda_setup
+      }
 
-# This actually calls the above function. If your shell is very slow to start, you can comment out this line
-# (but will then need to manually call initconda before you use it in a given shell)
-initconda
+      # This actually calls the above function. If your shell is very slow to start, you can comment out this line
+      # (but will then need to manually call initconda before you use it in a given shell)
+      initconda
       ```
    * Additionally to avoid quota issues, you are advised to put the following in `~/.condarc`:
-```
-envs_dirs:
-    - /home/scratch/[GBOusername]/.conda
-pkgs_dirs:
-    - /home/scratch/[GBOusername]/conda_packages
-```
+      ```
+      envs_dirs:
+          - /home/scratch/[GBOusername]/.conda
+      pkgs_dirs:
+          - /home/scratch/[GBOusername]/conda_packages
+      ```
    * Open a new terminal or execute `source ~/.bash_profile` to load your new settings
 
 
