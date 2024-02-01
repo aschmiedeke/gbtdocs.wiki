@@ -106,12 +106,12 @@ alias gbtdocsEdit="cd $DOCS_ROOT/source"
 
 
 1. Open a terminal
-   1. `gbtdocsRun`
+   1. Execute `gbtdocsRun`
       This will launch the autobuild, open the link in a browser on your local machine (you don't need to do that on your host machine, e.g. planck)
 
    
 1. Open a second terminal
-   1. `gbtdocsEdit`
+   1. Execute `gbtdocsEdit`
    1. Check if there are changes upstream and merge them, i.e. keep your clone in sync.
    1. Create a new branch (or switch to the branch you already have and continue working). 
    1. start editing and check the results (autobuild will build the system and automatically update it in your browser view, whenever you save the code).
