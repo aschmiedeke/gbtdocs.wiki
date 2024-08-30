@@ -14,7 +14,7 @@ This page holds instructions for internal use.
 
 
 1. Clone the forked repository to a local directory 
-   * got to your chosen directory on your chosen machine, e.g.
+   * go to your chosen directory on your chosen machine, e.g.
       * machine: planck
       * directory: /home/scratch/GBOusername/documentation
    * clone git repository: `git clone git@github.com:<yourGitHubUsername>/gbtdocs.git`
