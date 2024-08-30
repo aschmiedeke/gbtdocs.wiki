@@ -45,8 +45,8 @@ Heading H6
 
 ## Lists
 
-Ordered list: `#.`
-Unordered list: `* `
+* Ordered list: `#.`
+* Unordered list: `* `
 
 * lists within lists are explained here: [https://sublime-and-sphinx-guide.readthedocs.io/en/latest/lists.html](https://sublime-and-sphinx-guide.readthedocs.io/en/latest/lists.html)
 
