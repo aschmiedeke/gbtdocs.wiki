@@ -57,12 +57,12 @@ Heading H6
 
 * Single "in-line": `\```
 * Code-block:
+
+````
 ```
-\```
-&grave;
 Your code goes here
-\```
 ```
+````
 * Code-block using admonitions
 ```
 .. code-block::
