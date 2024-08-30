@@ -2,6 +2,9 @@ Welcome to the GBTdocs wiki!
 
 This page holds instructions for internal use.
 
+* [Setup your environment]()
+* [GBTdocs RST cheat sheet](GBTdocs RST Cheat Sheet)
+
 
 # Contribute
 
