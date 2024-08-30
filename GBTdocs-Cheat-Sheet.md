@@ -65,7 +65,7 @@ Your code goes here
 ````
 * Code-block using admonitions
 ```
-.. code-block::
+.. code-block:: python
     :linenos:
     
      Add your code here
