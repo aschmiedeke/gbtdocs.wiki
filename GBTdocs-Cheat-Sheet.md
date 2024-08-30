@@ -11,6 +11,8 @@ This page holds information for editing RST files. This page is not complete, bu
 ## Heading sizes
 
 * Note: The heading over- and underlines have to be as long as the text of the heading.
+* Put a blank line before and after the heading
+
 
 H1 
 ```
